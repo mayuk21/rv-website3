@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>RV Community</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Orbitron', sans-serif;
+  background: black;
+  color: white;
+  text-align: center;
+}
+
+/* HEADER */
+header {
+  padding: 80px 20px;
+  background: radial-gradient(circle, #0f172a, #000);
+}
+
+h1 {
+  font-size: 3.5em;
+  color: #00f7ff;
+  text-shadow: 0 0 20px #00f7ff;
+}
+
+.owner {
+  margin-top: 10px;
+  color: #aaa;
+  font-size: 1em;
+}
+
+/* BUTTON */
+.btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 15px 35px;
+  font-size: 1.2em;
+  color: white;
+  background: linear-gradient(45deg, #5865F2, #00f7ff);
+  border-radius: 12px;
+  text-decoration: none;
+  transition: 0.3s;
+  box-shadow: 0 0 15px #00f7ff;
+}
+
+.btn:hover {
+  transform: scale(1.1);
+}
+
+/* SECTIONS */
+section {
+  padding: 60px 20px;
+}
+
+.card {
+  background: #0f172a;
+  margin: 15px auto;
+  padding: 20px;
+  max-width: 400px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px #00f7ff33;
+}
+
+/* GAME */
+.game-box {
+  margin-top: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 10px;
+  border-radius: 10px;
+  border: none;
+  background: #00f7ff;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.result {
+  margin-top: 15px;
+  font-size: 1.2em;
+  color: #00f7ff;
+}
+
+/* FOOTER */
+footer {
+  padding: 20px;
+  background: #020617;
+  color: #777;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>RV COMMUNITY</h1>
+  <div class="owner">👑 Owner: Affix Reloaded</div>
+  <p>Join the ultimate gaming & chill server 🚀</p>
+  <a href="https://discord.gg/7pcEZGbWr5" class="btn">Join Server</a>
+</header>
+
+<section>
+  <h2>🔥 Features</h2>
+  <div class="card">🎮 Gaming Community</div>
+  <div class="card">💬 Active Chat & Voice</div>
+  <div class="card">🎁 Giveaways & Events</div>
+  <div class="card">👑 Friendly Staff</div>
+</section>
+
+<section>
+  <h2>🎲 Mini Game (Coin Flip)</h2>
+
+  <div class="game-box">
+    <p>Choose Heads or Tails</p>
+    <button onclick="flipCoin('Heads')">Heads</button>
+    <button onclick="flipCoin('Tails')">Tails</button>
+
+    <div class="result" id="result"></div>
+  </div>
+</section>
+
+<section>
+  <h2>📜 Rules</h2>
+  <div class="card">Respect everyone</div>
+  <div class="card">No spam or toxicity</div>
+  <div class="card">Follow Discord guidelines</div>
+</section>
+
+<footer>
+  © 2026 RV Community | Made with 💙
+</footer>
+
+<script>
+function flipCoin(choice) {
+  const result = Math.random() < 0.5 ? "Heads" : "Tails";
+  let text = "Result: " + result + "<br>";
+
+  if (choice === result) {
+    text += "🎉 You Win!";
+  } else {
+    text += "😢 You Lose!";
+  }
+
+  document.getElementById("result").innerHTML = text;
+}
+</script>
+
+</body>
+</html>
